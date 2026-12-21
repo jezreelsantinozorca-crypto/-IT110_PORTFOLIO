@@ -115,7 +115,6 @@ const PORTFOLIO_DATA = {
 
 const DATA_URL = "data/portfolio.json";
 
-/* Small helper: create an element, set attributes, append children. */
 function h(tag, attrs = {}, ...children) {
   const node = document.createElement(tag);
   for (const [key, value] of Object.entries(attrs)) {
@@ -131,12 +130,10 @@ function externalLink(link) {
   return h("a", { href: link.url, target: "_blank", rel: "noopener noreferrer", "aria-label": `${link.label} (opens in a new tab)` }, link.label);
 }
 
-/* 1. Fetch + check the response + parse the JSON */
+
 async function loadPortfolio() {
   return PORTFOLIO_DATA;
-}
 
-/* 2. Rendering functions: each one reads from the data and fills the page */
 function renderProfile(profile) {
   $("hero-role").textContent = [profile.title, profile.section].filter(Boolean).join(" · ");
   $("hero-name").textContent = profile.name;
@@ -165,7 +162,6 @@ function renderSkills(groups) {
   );
 }
 
-/* Full-screen image viewer */
 let lightbox = null;
 function openLightbox(title, sources, start, onChange) {
   let index = start, zoomed = false;
@@ -204,7 +200,6 @@ function openLightbox(title, sources, start, onChange) {
     } else resetZoom();
     zoomed = !zoomed;
   };
-  /* Fresh handlers each time the viewer opens */
   prev.onclick = () => go(index - 1);
   next.onclick = () => go(index + 1);
   close.onclick = () => dlg.close();
@@ -297,7 +292,7 @@ function createProjectCard(project) {
     select(t);
     if (slidesOf(t).length && thumb.showSlide) thumb.showSlide(slidesOf(t)[0]);
   }));
-  /* Used by the filter bar: pick a tag from outside, or reset with null */
+  
   const pick = (name) => {
     if (name && project.tech.includes(name)) {
       current = name;
@@ -330,7 +325,6 @@ function renderProjects(projects) {
   const cards = projects.map((project) => ({ project, node: createProjectCard(project) }));
   $("projects-list").replaceChildren(...cards.map((card) => card.node));
 
-  /* Filter buttons are built from the technologies listed in the JSON */
   const bar = $("project-filters");
   if (!bar) return;
   const tags = ["All", ...new Set(projects.flatMap((project) => project.tech))];
@@ -395,7 +389,6 @@ function renderFooter(profile) {
   $("footer-text").textContent = `© ${new Date().getFullYear()} ${profile.name}. Built with HTML5, CSS3, JavaScript, and JSON.`;
 }
 
-/* Make the name as large as fits on one line, so it never breaks */
 function fitName() {
   const heading = $("hero-name");
   const box = heading.parentElement;
@@ -407,7 +400,6 @@ function fitName() {
   heading.style.fontSize = `${Math.min(size, 84)}px`;
 }
 
-/* 3. Interface: dark mode, mobile menu, project dialog */
 function setupInterface() {
   const root = document.documentElement;
   const themeButton = $("theme-toggle");
@@ -446,7 +438,6 @@ function setupInterface() {
   }
 }
 
-/* 4. Start: load the data, render what this page has, show an error if anything fails */
 const has = (id) => document.getElementById(id) !== null;
 
 async function init() {
@@ -482,12 +473,10 @@ async function init() {
 init();
 
 
-/* Reveal sections on scroll */
 if ("IntersectionObserver" in window) {
   const enter = new IntersectionObserver((entries) => {
     entries.forEach((e) => { if (e.isIntersecting) e.target.classList.add("in"); });
   }, { rootMargin: "0px 0px -60px 0px" });
-  /* reset only once fully off screen, so it replays without flickering */
   const leave = new IntersectionObserver((entries) => {
     entries.forEach((e) => { if (!e.isIntersecting) e.target.classList.remove("in"); });
   });
