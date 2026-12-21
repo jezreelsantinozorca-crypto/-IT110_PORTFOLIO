@@ -1,0 +1,182 @@
+{
+  "profile": {
+    "name": "Jezreel Santino L. Zorca",
+    "photo": "images/profile.jpg",
+    "photoAlt": "Photo of Jezreel Santino L. Zorca",
+    "title": "BSIT Student & Aspiring Web Developer",
+    "section": "",
+    "location": "Butuan City, Philippines",
+    "tagline": "I build web apps, databases, and C programs.",
+    "about": [
+      "I am a second-year BSIT student at Caraga State University from Butuan City.",
+      "I enjoy building web apps, working with databases, and writing C programs that solve small, real problems."
+    ],
+    "interests": [
+      "Web development",
+      "Open source",
+      "Problem solving"
+    ],
+    "goals": [
+      "I want to grow into a web developer who builds reliable, easy-to-use applications."
+    ]
+  },
+  "skills": [
+    {
+      "category": "Frontend",
+      "items": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Backend & Database",
+      "items": [
+        "PHP",
+        "MySQL",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "Programming & Tools",
+      "items": [
+        "C Programming",
+        "Git & GitHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Student Records REST API",
+      "description": "A class project that stores and manages student records through REST API endpoints backed by a MySQL database.",
+      "tech": [
+        "PHP",
+        "MySQL",
+        "XAMPP",
+        "Postman"
+      ],
+      "techImages": {
+        "PHP": 1,
+        "MySQL": 2,
+        "XAMPP": 3,
+        "Postman": 4
+      },
+      "images": [
+        "images/student-records-rest-api-1.webp",
+        "images/student-records-rest-api-2.webp",
+        "images/student-records-rest-api-3.webp",
+        "images/student-records-rest-api-4.webp",
+        "images/student-records-rest-api-5.webp"
+      ],
+      "buttonLabel": "View Projects ↗",
+      "buttonUrl": "https://github.com/jezreelsantinozorca-crypto/-IT110_PORTFOLIO/tree/main/api",
+      "links": []
+    },
+    {
+      "title": "Interactive JavaScript Calculator",
+      "description": "A functional web-based calculator built with vanilla HTML, CSS, and JavaScript featuring basic arithmetic operations, decimal support, clear functionality, and division-by-zero error handling.",
+      "tech": [
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "images": [
+        "images/interactive-javascript-calculator-1.webp",
+        "images/interactive-javascript-calculator-2.webp",
+        "images/interactive-javascript-calculator-3.webp",
+        "images/interactive-javascript-calculator-4.webp"
+      ],
+      "techImages": {
+        "HTML": 1,
+        "CSS": 2,
+        "JavaScript": 3
+      },
+      "buttons": [
+        {
+          "label": "View Projects ↗",
+          "url": "https://github.com/jezreelsantinozorca-crypto/-IT110_PORTFOLIO/tree/main/Calculator"
+        },
+        {
+          "label": "Live Demo ↗",
+          "url": "https://jezreelsantinozorca-crypto.github.io/IT110_PORTFOLIO-calculator/",
+          "style": "outline"
+        }
+      ],
+      "links": []
+    },
+    {
+      "title": "Employee Management System",
+      "description": "A console-based CRUD application in C featuring structured employee records, search/update/delete operations, and persistent data storage using file handling.",
+      "tech": [
+        "C",
+        "Structs",
+        "File Handling"
+      ],
+      "images": [
+        "images/employee-management-system-1.webp",
+        "images/employee-management-system-2.webp",
+        "images/employee-management-system-3.webp",
+        "images/employee-management-system-4.webp",
+        "images/employee-management-system-5.webp",
+        "images/employee-management-system-6.webp"
+      ],
+      "techImages": {
+        "C": [
+          1,
+          2
+        ],
+        "Structs": [
+          3,
+          4
+        ],
+        "File Handling": 5
+      },
+      "buttons": [
+        {
+          "label": "View Projects ↗",
+          "url": "https://github.com/jezreelsantinozorca-crypto/-IT110_PORTFOLIO/blob/main/Employee%20Management%20System.c"
+        }
+      ],
+      "links": []
+    }
+  ],
+  "education": [
+    {
+      "school": "Caraga State University",
+      "program": "BS Information Technology",
+      "years": "2025 – Present",
+      "details": "Studying web development, databases, networking, and programming fundamentals."
+    },
+    {
+      "school": "Agusan National High School",
+      "program": "High School",
+      "years": "2019 – 2025",
+      "details": "Completed junior and senior high school, building a strong foundation in computer literacy, logical problem-solving, and academic fundamentals."
+    },
+    {
+      "school": "Butuan City Special Education Center",
+      "program": "Elementary",
+      "years": "2013 – 2019",
+      "details": "Completed primary education and developed foundational skills in mathematics, communication, and basic computer usage."
+    }
+  ],
+  "contact": {
+    "message": "Want to work together or just say hello? Send me an email.",
+    "email": "jezreelzorca15@gmail.com",
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/jezreelsantinozorca-crypto"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/jezreel-santino-zorca-665a6b457/"
+      },
+      {
+        "label": "Facebook",
+        "url": "https://www.facebook.com/ino.zorca.7"
+      }
+    ],
+    "phone": "+63 938 138 4804"
+  }
+}
