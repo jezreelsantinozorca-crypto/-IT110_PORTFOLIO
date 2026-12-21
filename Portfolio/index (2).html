@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Portfolio</title>
+  <meta name="claude:search" content="A personal student portfolio website with a home page (About Me, Skills, Education, Contact) and a separate Projects page with detail pop-ups. Dark mode switch. Content is rendered from a JSON data file. Light blueprint-grid look. Similar to a developer portfolio template.">
+  <meta name="description" content="Personal portfolio website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#home">Portfolio</a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="theme-toggle" id="theme-toggle" type="button">Dark mode</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <div id="app-error" class="error" role="alert" hidden></div>
+
+  <main id="main">
+    <section data-view="home" id="home" class="hero">
+      <div class="hero-text">
+      <p class="hero-role" id="hero-role"></p>
+      <h1 id="hero-name">Loading portfolio...</h1>
+      <p class="hero-tagline" id="hero-tagline"></p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">View Projects</a>
+        <a class="btn" href="#contact">Contact Me</a>
+      </div>
+      </div>
+      <img class="hero-photo" id="hero-photo" alt="" hidden>
+    </section>
+
+    <section data-view="home" id="about" aria-labelledby="about-h">
+      <h2 id="about-h">About Me</h2>
+      <div id="about-text"></div>
+      <div class="about-grid">
+        <div>
+          <h3>Interests</h3>
+          <ul id="about-interests" class="chips"></ul>
+        </div>
+        <div>
+          <h3>Goals</h3>
+          <ul id="about-goals" class="bullets"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section data-view="home" id="skills" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <div id="skills-list" class="grid"></div>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h" >Projects</h2>
+      <p>Things I've built. Select a project to see more.</p>
+      <div id="project-filters" class="filters" role="group" aria-label="Filter projects by technology"></div>
+      <div id="projects-list" class="grid"><p>Loading projects...</p></div>
+    </section>
+
+    <section data-view="home" id="education" aria-labelledby="education-h">
+      <h2 id="education-h">Education</h2>
+      <ol id="education-list" class="timeline"></ol>
+    </section>
+
+    <section data-view="home" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <p id="contact-message"></p>
+      <div class="grid contact-grid">
+        <div class="card"><h3>Email</h3><a id="contact-email" href="#contact"></a></div>
+        <div class="card"><h3>Phone</h3><a id="contact-phone" href="#contact"></a></div>
+      </div>
+      <ul id="contact-links" class="link-row"></ul>
+    </section>
+
+    </main>
+
+  <dialog id="project-dialog" aria-labelledby="dialog-title">
+    <button class="close" id="dialog-close" type="button" aria-label="Close">×</button>
+    <div id="dialog-body"></div>
+  </dialog>
+
+  <footer class="site-footer">
+    <p id="footer-text"></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
